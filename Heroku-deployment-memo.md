@@ -12,3 +12,5 @@ Push to master:
 ```
 git push heroku <deployed-branch>:master
 ```
+
+[How to](https://zimmergren.net/building-an-asp-net-5-web-application-net-core-and-host-it-in-the-heroku-cloud/)
